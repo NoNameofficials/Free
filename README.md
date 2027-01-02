@@ -96,7 +96,7 @@ Besoin d'aide ou envie de suivre l'actualité du projet ?
 
 🚀 **Dernière version :** `v1.4.0`
 
-📅 **Statistiques mises à jour :** `01/01/2027`
+📅 **Statistiques mises à jour :** `02/01/2027`
 <!-- APK_DOWNLOADS_END -->
 
 </p>
